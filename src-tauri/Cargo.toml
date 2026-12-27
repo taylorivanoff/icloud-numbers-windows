@@ -1,6 +1,6 @@
 [package]
 name = "icloud-numbers"
-version = "2.0.6"
+version = "2.0.7"
 description = "iCloud Numbers for Windows (Tauri)"
 authors = ["Taylor Ivanoff"]
 edition = "2021"
